@@ -18,6 +18,14 @@ binding = "ASSETS"
 [observability]
 enabled = true
 
+# One event per request on top of what the Worker logs. Workers Logs bill by GB.
+[observability.logs]
+enabled = true
+invocation_logs = false
+
+[observability.traces]
+enabled = false
+
 # Cron trigger
 [triggers]
 crons = ["0 0 * * *"]
